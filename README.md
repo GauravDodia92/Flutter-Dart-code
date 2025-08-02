@@ -1,2 +1,6 @@
 # Flutter-Dart-code
-Mobile App to capture patient photo and Visual overlay of dental treatments, AI treatment suggestions, Annotation tools like shapes, text, colors, Sharing the edited image via WhatsApp
+Camera access to capture patient photos
+AI treatment suggestions (mocked for demo)
+Visual overlay of dental treatments (braces, caps, etc.)
+Annotation tools like shapes, text, colors
+Sharing the edited image via WhatsApp or other apps
